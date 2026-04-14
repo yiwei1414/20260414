@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <script src="libraries/p5.min.js"></script>
+  <script src="libraries/p5.sound.min.js"></script>
+  <meta charset="utf-8" />
+  <style>
+    body {
+      margin: 0;
+      display: flex;
+      overflow: hidden;
+      background-color: #1a1a1a;
+      color: white;
+      font-family: sans-serif;
+    }
+    #canvas-container {
+      width: 400px; /* 左側導覽寬度 */
+      height: 100vh;
+    }
+    #display-area {
+      flex-grow: 1;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #222;
+    }
+    .info-bar {
+      padding: 15px;
+      background: #333;
+      text-align: center;
+      font-size: 1.2rem;
+      border-bottom: 1px solid #444;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <div id="display-area">
+    <div class="info-bar" id="week-title">時光記憶圖譜 - 請點選節點</div>
+    <iframe id="showcase-frame" src=""></iframe>
+  </div>
+  <script src="sketch.js"></script>
+</body>
+</html>
